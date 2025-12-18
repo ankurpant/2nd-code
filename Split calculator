@@ -1,0 +1,4 @@
+a = int(input("Enter a numner = "))
+b = int(input("enter people = "))
+c= a/b
+print("The amount per person = ",c)
